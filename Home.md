@@ -1,7 +1,6 @@
 Welcome to the mybatis-study wiki!
 
-建表语句
-CREATE TABLE `users` (
+`CREATE TABLE `users` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `email` varchar(64) DEFAULT NULL,
   `username` varchar(64) DEFAULT NULL,
@@ -12,4 +11,4 @@ CREATE TABLE `users` (
   UNIQUE KEY `ix_users_email` (`email`),
   UNIQUE KEY `ix_users_username` (`username`),
   KEY `role_id` (`role_id`),
-) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8;
+) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8;`
